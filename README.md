@@ -150,6 +150,60 @@ My portfolio: experience, projects and writing — plus an **[AI assistant](http
 <div align="center">
 
 <!-- HEATMAPS:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2026-dark.svg" />
+  <img src="./assets/heatmap-2026-light.svg" alt="2026 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2025-dark.svg" />
+  <img src="./assets/heatmap-2025-light.svg" alt="2025 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2024-dark.svg" />
+  <img src="./assets/heatmap-2024-light.svg" alt="2024 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2023-dark.svg" />
+  <img src="./assets/heatmap-2023-light.svg" alt="2023 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2022-dark.svg" />
+  <img src="./assets/heatmap-2022-light.svg" alt="2022 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2021-dark.svg" />
+  <img src="./assets/heatmap-2021-light.svg" alt="2021 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2020-dark.svg" />
+  <img src="./assets/heatmap-2020-light.svg" alt="2020 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2019-dark.svg" />
+  <img src="./assets/heatmap-2019-light.svg" alt="2019 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2018-dark.svg" />
+  <img src="./assets/heatmap-2018-light.svg" alt="2018 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2017-dark.svg" />
+  <img src="./assets/heatmap-2017-light.svg" alt="2017 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2016-dark.svg" />
+  <img src="./assets/heatmap-2016-light.svg" alt="2016 contribution heatmap" width="100%" />
+</picture>
 <!-- HEATMAPS:END -->
 
 <sub>Heatmaps, stats and the snake are regenerated daily by a <a href="./.github/workflows/profile.yml">GitHub Action</a> from the GitHub API.</sub>
