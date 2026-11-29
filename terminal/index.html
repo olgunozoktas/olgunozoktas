@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>olgun@terminal — Olgun Özoktaş</title>
+<meta name="description" content="An interactive terminal about Olgun Özoktaş — Senior Software Engineer & Team Lead. Try ls, cat about.txt, neofetch." />
+<style>
+  :root {
+    --bg: #0d1117; --panel: #010409; --border: #30363d; --text: #e6edf3; --muted: #8b949e;
+    --blue: #58a6ff; --green: #3fb950; --yellow: #e3b341; --red: #ff7b72; --purple: #d2a8ff; --orange: #f0883e;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 15% 10%, rgba(88,166,255,.12), transparent 60%), var(--bg);
+    color: var(--text); font-family: var(--mono); font-size: 14px; line-height: 1.55;
+    display: flex; align-items: center; justify-content: center; padding: 24px;
+  }
+  .window {
+    width: min(960px, 100%); height: min(640px, calc(100vh - 48px));
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.55); display: flex; flex-direction: column; overflow: hidden;
+  }
+  .bar { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-bottom: 1px solid var(--border); background: #0d1117; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .bar .title { flex: 1; text-align: center; color: var(--muted); font-size: 12px; margin-right: 52px; }
+  #screen { flex: 1; overflow-y: auto; padding: 16px 18px 24px; cursor: text; }
+  #screen::-webkit-scrollbar { width: 10px; } #screen::-webkit-scrollbar-thumb { background: #21262d; border-radius: 6px; }
+  .line { white-space: pre-wrap; word-break: break-word; }
+  .prompt { color: var(--green); } .path { color: var(--blue); } .muted { color: var(--muted); }
+  .blue { color: var(--blue); } .green { color: var(--green); } .yellow { color: var(--yellow); }
+  .red { color: var(--red); } .purple { color: var(--purple); } .orange { color: var(--orange); }
+  .bold { font-weight: 700; }
+  a { color: var(--blue); text-decoration: none; border-bottom: 1px dotted rgba(88,166,255,.5); }
+  a:hover { border-bottom-style: solid; }
+  .input-row { display: flex; gap: 8px; align-items: baseline; }
+  #cmd {
+    flex: 1; background: transparent; border: 0; outline: 0; color: var(--text);
+    font: inherit; caret-color: var(--blue); padding: 0; min-width: 0;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px; border-top: 1px solid var(--border); background: #0d1117; }
+  .chips button {
+    font: 12px var(--mono); color: var(--text); background: #161b22; border: 1px solid var(--border);
+    border-radius: 999px; padding: 4px 10px; cursor: pointer;
+  }
+  .chips button:hover { border-color: var(--blue); color: var(--blue); }
+  .grid { display: grid; grid-template-columns: auto 1fr; column-gap: 24px; }
+  @media (max-width: 600px) { .wide { display: none; } body { padding: 0; } .window { height: 100vh; border-radius: 0; } body { font-size: 13px; } }
+</style>
+</head>
+<body>
+<div class="window" role="application" aria-label="Interactive terminal about Olgun Özoktaş">
+  <div class="bar">
+    <span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>
+    <span class="title">olgun@github: ~<span class="wide"> — demo shell, nothing real runs here</span></span>
+  </div>
+  <div id="screen" aria-live="polite">
+    <div id="out"></div>
+    <div class="input-row">
+      <span id="ps1"></span>
+      <input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type a command" />
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+</div>
+
+<script>
+(() => {
+  const USER = "olgun", HOST = "github", GH = "olgunozoktas";
+  const out = document.getElementById("out");
+  const input = document.getElementById("cmd");
+  const screen = document.getElementById("screen");
+  const ps1El = document.getElementById("ps1");
+
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const link = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${esc(label || url.replace(/^https?:\/\//, ""))}</a>`;
+  const c = (cls, s) => `<span class="${cls}">${s}</span>`;
+
+  // ---------- virtual filesystem ----------
+  const FS = {
+    type: "dir", children: {
+      "about.txt": { type: "file", body: () => [
+        c("bold", "Olgun Özoktaş"),
+        "Senior Software Engineer & Team Lead · Ph.D. candidate in Computer Engineering · MSc",
+        "",
+        "8+ years shipping production systems. Leading a team of 4 on high-volume CRM",
+        "systems at " + c("yellow", "Northern Cyprus Turkcell") + " (Lifecell Digital) since Dec 2024.",
+        "Built platforms for 30,000+ concurrent users with up to 40% performance gains.",
+        "100% Job Success on Upwork — enterprise CRMs, education platforms, PDF analytics.",
+        "",
+        "Nights and weekends: I build products that do one job well — see " + c("blue", "ls products/"),
+      ]},
+      "experience.md": { type: "file", body: () => [
+        c("bold", "## Experience"),
+        "",
+        c("yellow", "Northern Cyprus Turkcell") + " — Senior Software Engineer & Team Lead " + c("muted", "(Oct 2021 – now)"),
+        "  · Team lead of 4 developers since Dec 2024, CRM team (Lifecell Digital)",
+        "  · PHP, Laravel, React, MySQL, PostgreSQL, LDAP, Oracle SQL procedures",
+        "  · Payment-gateway integration that raised system payments by 45%",
+        "  · Python & Node scripts for CPE management and base-station monitoring (Graylog, Grafana)",
+        "",
+        c("yellow", "Docujar") + " — PDF engagement analytics, custom heatmap algorithm, AI document chatbot",
+        c("yellow", "University CRM") + " — 20,000+ students & staff, LDAP SSO, 15% faster page loads",
+        "",
+        "More: " + link("https://olgunozoktas.com"),
+      ]},
+      "skills.txt": { type: "file", body: () => [
+        c("purple", "backend   ") + "PHP · Laravel · Livewire · Go · Node.js · Python · FastAPI",
+        c("purple", "frontend  ") + "React · TypeScript · Astro · Next.js · Alpine.js · Tailwind CSS",
+        c("purple", "data      ") + "MySQL · PostgreSQL · Oracle SQL · Redis",
+        c("purple", "infra     ") + "Cloudflare Workers · Docker · Linux · Nginx · Red Hat",
+        c("purple", "research  ") + "Blockchain systems (Ph.D.)",
+      ]},
+      "contact.txt": { type: "file", body: () => [
+        "web       " + link("https://olgunozoktas.com"),
+        "assistant " + link("https://olgunozoktas.com/assistant", "olgunozoktas.com/assistant") + c("muted", "  ← AI that knows my work"),
+        "github    " + link("https://github.com/" + GH),
+        "linkedin  " + link("https://linkedin.com/in/olgunozoktas"),
+        "upwork    " + link("https://www.upwork.com/freelancers/olgunozoktas", "upwork.com/freelancers/olgunozoktas"),
+        "email     " + `<a href="mailto:olgun_ozoktas@hotmail.com">olgun_ozoktas@hotmail.com</a>`,
+      ]},
+      "products": { type: "dir", children: {
+        "main.app": prod("Main App", "https://main.app", "BUILDING NOW", "Find the right app for your problem — apps, browser extensions and website templates in one place. 3,447 apps across 21 categories, compare and install in one click. HTMLPick templates live here now."),
+        "findutils.com": prod("FindUtils", "https://findutils.com", "463 tools", "Browser tools, one job each — dev tools, converters, generators, calculators, security, SEO. REST API and MCP server included."),
+        "emojifavicons.com": prod("EmojiFavicons", "https://emojifavicons.com", "3,773 emojis", "Any emoji as an SVG favicon from one <link> tag. Plus badges, OG images, cursors and a JS SDK."),
+        "datavisitors.com": prod("DataVisitors", "https://datavisitors.com", "waitlist open", "Software analytics for websites, apps and servers — retention cohorts, funnels, custom events and AI explanations."),
+      }},
+      "packages": { type: "dir", children: {
+        "laravel-security-check": pkg("laravel-security-check", "Security checks for Laravel & Livewire apps without AI — php artisan security:check, one file per check."),
+        "laravel-page-performance": pkg("laravel-page-performance", "Measures what every Laravel page actually costs: warmed medians, repeated queries with file:line, per-component Livewire timing."),
+        "laravel-trusted-devices": pkg("laravel-trusted-devices", "\"Keep me signed in on this machine\" for Laravel + Fortify — trusted devices skip the 2FA code."),
+      }},
+      "open-source": { type: "dir", children: {
+        "go-security-check": repo("go-security-check", "Security checks for Go modules using go/ast"),
+        "go-performance-check": repo("go-performance-check", "Performance checks, benchmark compare and route latency for Go"),
+        "ts-security-check": repo("ts-security-check", "Security checks for TS/JS built on the compiler's parser"),
+        "ts-performance-check": repo("ts-performance-check", "Route latency and event-loop delay for Node services"),
+        "livewire-alpine-skills": repo("livewire-alpine-skills", "Agent skills for Livewire v4 + Alpine.js v3, with a 21-rule reviewer"),
+        "cloudflare-bot-defense-skill": repo("cloudflare-bot-defense-skill", "Stop spam orders, card testers and scrapers at Cloudflare's edge"),
+      }},
+      ".secret": { type: "file", body: () => ["🥚 You found it. The real secret: ship small, ship daily. " + c("muted", "(118k+ contributions this year say so)")] },
+    },
+  };
+  function prod(name, url, tag, desc) {
+    return { type: "file", url, body: () => [c("bold", name) + "  " + c("orange", "[" + tag + "]"), desc, "→ " + link(url)] };
+  }
+  function pkg(name, desc) {
+    return { type: "file", url: "https://packagist.org/packages/olgunozoktas/" + name, body: () => [
+      c("bold", "olgunozoktas/" + name), desc, "",
+      c("muted", "$ ") + "composer require olgunozoktas/" + name,
+      "→ " + link("https://packagist.org/packages/olgunozoktas/" + name) + "  " + link("https://github.com/" + GH + "/" + name, "source"),
+    ]};
+  }
+  function repo(name, desc) {
+    return { type: "file", url: "https://github.com/" + GH + "/" + name, body: () => [c("bold", name), desc, "→ " + link("https://github.com/" + GH + "/" + name)] };
+  }
+
+  let cwd = []; // path segments from ~
+  const pathStr = (p = cwd) => "~" + (p.length ? "/" + p.join("/") : "");
+  function resolve(arg) {
+    if (!arg || arg === "~") return [];
+    let parts = arg.startsWith("~") ? arg.slice(1).split("/") : arg.startsWith("/") ? arg.slice(1).split("/") : [...cwd, ...arg.split("/")];
+    const stack = [];
+    for (const p of parts) {
+      if (!p || p === ".") continue;
+      if (p === "..") stack.pop(); else stack.push(p);
+    }
+    return stack;
+  }
+  function node(path) {
+    let n = FS;
+    for (const p of path) { if (n.type !== "dir" || !n.children[p]) return null; n = n.children[p]; }
+    return n;
+  }
+
+  // ---------- output helpers ----------
+  function print(html = "", cls = "") {
+    const d = document.createElement("div");
+    d.className = "line " + cls;
+    d.innerHTML = html;
+    out.appendChild(d);
+  }
+  const printLines = (arr) => arr.forEach((l) => print(l));
+  function setPrompt() { ps1El.innerHTML = c("prompt", `${USER}@${HOST}`) + ":" + c("path", pathStr()) + "$"; }
+  function echoCommand(cmd) { print(c("prompt", `${USER}@${HOST}`) + ":" + c("path", pathStr()) + "$ " + esc(cmd)); }
+  const scroll = () => (screen.scrollTop = screen.scrollHeight);
+
+  // ---------- commands ----------
+  const startedAt = Date.now();
+  const COMMANDS = {
+    help: { desc: "list commands", run: () => {
+      print(c("bold", "Things you can try:"));
+      const rows = [
+        ["whoami", "who I am, in one line"], ["ls [dir]", "list files (try ls products)"], ["cd <dir>", "change directory"],
+        ["cat <file>", "read a file (cat about.txt)"], ["open <name>", "open a product or link in a new tab"],
+        ["neofetch", "the classic system card"], ["projects", "what I'm building"], ["packages", "my Packagist packages"],
+        ["skills", "tech stack"], ["contact", "how to reach me"], ["gh", "live GitHub stats (fetched now)"],
+        ["tree", "the whole filesystem"], ["history", "commands you ran"], ["clear", "clear the screen"],
+      ];
+      print(`<div class="grid">${rows.map(([a, b]) => c("blue", esc(a)) + c("muted", esc(b))).join("")}</div>`);
+      print(c("muted", "Tab completes, ↑/↓ walks history. Some classics are here too — try sudo, rm -rf /, vim."));
+    }},
+    whoami: { desc: "who am I", run: () => print("olgun — senior software engineer · team lead @ " + c("yellow", "Northern Cyprus Turkcell") + " · ph.d. candidate · building " + link("https://main.app", "main.app")) },
+    ls: { desc: "list directory", run: (args) => {
+      const showAll = args.includes("-a") || args.includes("-la") || args.includes("-al");
+      const target = args.find((a) => !a.startsWith("-"));
+      const p = resolve(target); const n = node(p);
+      if (!n) return print(c("red", `ls: cannot access '${esc(target)}': No such file or directory`));
+      if (n.type === "file") return print(esc(target));
+      const names = Object.keys(n.children).filter((k) => showAll || !k.startsWith(".")).sort();
+      print(names.map((k) => n.children[k].type === "dir" ? c("blue bold", esc(k) + "/") : esc(k)).join("   "));
+    }},
+    cd: { desc: "change dir", run: (args) => {
+      const p = resolve(args[0]); const n = node(p);
+      if (!n) return print(c("red", `cd: no such file or directory: ${esc(args[0])}`));
+      if (n.type !== "dir") return print(c("red", `cd: not a directory: ${esc(args[0])}`));
+      cwd = p; setPrompt();
+    }},
+    pwd: { desc: "print dir", run: () => print("/home/olgun" + pathStr().slice(1)) },
+    cat: { desc: "read file", run: (args) => {
+      if (!args.length) return print(c("red", "cat: missing file operand") + c("muted", " — try cat about.txt"));
+      for (const a of args) {
+        const n = node(resolve(a));
+        if (!n) print(c("red", `cat: ${esc(a)}: No such file or directory`));
+        else if (n.type === "dir") print(c("red", `cat: ${esc(a)}: Is a directory`) + c("muted", ` — try ls ${esc(a)}`));
+        else printLines(n.body());
+      }
+    }},
+    open: { desc: "open link", run: (args) => {
+      const a = (args[0] || "").toLowerCase();
+      const aliases = { main: "products/main.app", mainapp: "products/main.app", "main.app": "products/main.app", findutils: "products/findutils.com",
+        emojifavicons: "products/emojifavicons.com", datavisitors: "products/datavisitors.com" };
+      const shortcuts = { github: "https://github.com/" + GH, linkedin: "https://linkedin.com/in/olgunozoktas", site: "https://olgunozoktas.com",
+        portfolio: "https://olgunozoktas.com", assistant: "https://olgunozoktas.com/assistant", upwork: "https://www.upwork.com/freelancers/olgunozoktas" };
+      let url = shortcuts[a];
+      if (!url) { const n = node(resolve(aliases[a] || args[0] || "")); url = n && n.url; }
+      if (!url) return print(c("red", `open: don't know '${esc(args[0] || "")}'`) + c("muted", " — try open main.app, open github, open assistant"));
+      print("opening " + link(url) + " …");
+      window.open(url, "_blank", "noopener");
+    }},
+    projects: { desc: "what I'm building", run: () => ["main.app", "findutils.com", "emojifavicons.com", "datavisitors.com"].forEach((k, i) => { if (i) print(""); printLines(FS.children.products.children[k].body()); }) },
+    packages: { desc: "packagist", run: () => Object.values(FS.children.packages.children).forEach((n, i) => { if (i) print(""); printLines(n.body()); }) },
+    skills: { desc: "stack", run: () => printLines(FS.children["skills.txt"].body()) },
+    contact: { desc: "reach me", run: () => printLines(FS.children["contact.txt"].body()) },
+    neofetch: { desc: "system card", run: () => {
+      const up = Math.floor((Date.now() - new Date("2016-05-06").getTime()) / 86400000);
+      const art = [
+        "   ___  _                    ",
+        "  / _ \\| | __ _ _   _ _ __   ",
+        " | | | | |/ _` | | | | '_ \\  ",
+        " | |_| | | (_| | |_| | | | | ",
+        "  \\___/|_|\\__, |\\__,_|_| |_| ",
+        "          |___/              ",
+      ];
+      const info = [
+        c("green bold", "olgun") + "@" + c("green bold", "github"),
+        "-------------------",
+        c("blue", "OS") + ": Laravel/Linux, mostly",
+        c("blue", "Host") + ": Northern Cyprus Turkcell",
+        c("blue", "Role") + ": Senior Software Engineer & Team Lead",
+        c("blue", "Uptime") + `: ${up.toLocaleString()} days on GitHub`,
+        c("blue", "Shell") + ": php artisan, go, node",
+        c("blue", "Projects") + ": main.app, FindUtils, EmojiFavicons, DataVisitors",
+        c("blue", "Research") + ": Blockchain (Ph.D.)",
+        ["#ff7b72", "#e3b341", "#3fb950", "#58a6ff", "#d2a8ff", "#f0883e"].map((col) => `<span style="background:${col}">   </span>`).join(""),
+      ];
+      if (screen.clientWidth < 640) return info.forEach((l) => print(l));
+      const rows = Math.max(art.length, info.length);
+      for (let i = 0; i < rows; i++) print(c("orange", esc((art[i] || "").padEnd(32, " "))) + (info[i] || ""));
+    }},
+    gh: { desc: "live github stats", run: async () => {
+      print(c("muted", "fetching api.github.com/users/" + GH + " …"));
+      try {
+        const r = await fetch("https://api.github.com/users/" + GH);
+        if (!r.ok) throw new Error(r.status);
+        const u = await r.json();
+        print(`${c("blue", "public repos")}  ${u.public_repos}`);
+        print(`${c("blue", "followers")}     ${u.followers}`);
+        print(`${c("blue", "member since")}  ${u.created_at.slice(0, 10)}`);
+        print(`${c("blue", "profile")}       ${link(u.html_url)}`);
+      } catch (e) { print(c("red", "gh: GitHub API is rate-limiting this browser right now — try again in a bit.")); }
+      scroll();
+    }},
+    tree: { desc: "fs tree", run: () => {
+      const walk = (n, prefix) => {
+        const keys = Object.keys(n.children).filter((k) => !k.startsWith(".")).sort();
+        keys.forEach((k, i) => {
+          const last = i === keys.length - 1, child = n.children[k];
+          print(c("muted", prefix + (last ? "└── " : "├── ")) + (child.type === "dir" ? c("blue bold", esc(k)) : esc(k)));
+          if (child.type === "dir") walk(child, prefix + (last ? "    " : "│   "));
+        });
+      };
+      print(c("blue bold", "~")); walk(FS, "");
+    }},
+    echo: { desc: "echo", run: (args) => print(esc(args.join(" "))) },
+    date: { desc: "date", run: () => print(new Date().toString()) },
+    uptime: { desc: "uptime", run: () => print(`up ${Math.round((Date.now() - startedAt) / 1000)}s in this tab · 8+ years in production`) },
+    history: { desc: "history", run: () => hist.forEach((h, i) => print(c("muted", String(i + 1).padStart(4, " ") + "  ") + esc(h))) },
+    clear: { desc: "clear", run: () => (out.innerHTML = "") },
+    sudo: { desc: "", run: (args) => print(args.length ? c("red", "olgun is not in the sudoers file. This incident will be reported. 🙂") : "usage: sudo &lt;command&gt;") },
+    rm: { desc: "", run: (args) => print(args.join(" ").includes("-rf") ? c("yellow", "Nice try. This filesystem is read-only — it's a résumé, not a server.") : c("red", "rm: permission denied")) },
+    vim: { desc: "", run: () => print("You're now stuck in vim. Just kidding — type " + c("blue", ":q") + " anyway, it feels good.") },
+    ":q": { desc: "", run: () => print(c("green", "Freedom.")) },
+    exit: { desc: "", run: () => print("There's no escape — but here's the way out: " + link("https://github.com/" + GH)) },
+    hire: { desc: "", run: () => printLines(["Let's talk! 👋", ...FS.children["contact.txt"].body()]) },
+  };
+  ["nano", "emacs", "code"].forEach((k) => (COMMANDS[k] = COMMANDS.vim));
+  COMMANDS.ll = { desc: "", run: () => COMMANDS.ls.run(["-la"]) };
+  COMMANDS.man = { desc: "", run: () => COMMANDS.help.run() };
+
+  // ---------- input handling ----------
+  const hist = []; let hIdx = 0;
+  async function exec(raw) {
+    const line = raw.trim();
+    echoCommand(raw);
+    if (!line) return scroll();
+    hist.push(line); hIdx = hist.length;
+    for (const part of line.split("&&")) {
+      const [name, ...args] = part.trim().split(/\s+/);
+      const cmd = COMMANDS[name] || COMMANDS[name.toLowerCase()];
+      if (!cmd) {
+        print(c("red", `${esc(name)}: command not found`) + c("muted", " — type ") + c("blue", "help"));
+        break;
+      }
+      await cmd.run(args);
+    }
+    scroll();
+  }
+
+  function complete() {
+    const v = input.value; const parts = v.split(/\s+/);
+    if (parts.length <= 1) {
+      const m = Object.keys(COMMANDS).filter((k) => k.startsWith(parts[0]) && !k.startsWith(":"));
+      if (m.length === 1) input.value = m[0] + " ";
+      else if (m.length > 1) { echoCommand(v); print(m.join("   ")); scroll(); }
+      return;
+    }
+    const last = parts[parts.length - 1];
+    const slash = last.lastIndexOf("/");
+    const dirPart = slash >= 0 ? last.slice(0, slash + 1) : "";
+    const base = slash >= 0 ? last.slice(slash + 1) : last;
+    const dir = node(resolve(dirPart || "."));
+    if (!dir || dir.type !== "dir") return;
+    const m = Object.keys(dir.children).filter((k) => k.startsWith(base) && (base.startsWith(".") || !k.startsWith(".")));
+    if (m.length === 1) {
+      const k = m[0]; parts[parts.length - 1] = dirPart + k + (dir.children[k].type === "dir" ? "/" : "");
+      input.value = parts.join(" ");
+    } else if (m.length > 1) { echoCommand(v); print(m.join("   ")); scroll(); }
+  }
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { const v = input.value; input.value = ""; exec(v); }
+    else if (e.key === "Tab") { e.preventDefault(); complete(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); if (hIdx > 0) input.value = hist[--hIdx]; }
+    else if (e.key === "ArrowDown") { e.preventDefault(); if (hIdx < hist.length - 1) input.value = hist[++hIdx]; else { hIdx = hist.length; input.value = ""; } }
+    else if (e.key === "l" && e.ctrlKey) { e.preventDefault(); out.innerHTML = ""; }
+    else if (e.key === "c" && e.ctrlKey) { e.preventDefault(); echoCommand(input.value + "^C"); input.value = ""; scroll(); }
+  });
+  screen.addEventListener("click", () => { if (!window.getSelection().toString()) input.focus(); });
+
+  const chips = ["help", "whoami", "ls", "cat about.txt", "ls products", "neofetch", "packages", "gh", "contact"];
+  const chipBox = document.getElementById("chips");
+  chips.forEach((t) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = t;
+    b.addEventListener("click", () => { exec(t); input.focus(); });
+    chipBox.appendChild(b);
+  });
+
+  // ---------- boot ----------
+  setPrompt();
+  printLines([
+    c("muted", "Last login: " + new Date().toDateString() + " on ttys001"),
+    "",
+    "Welcome to " + c("bold", "olgun's") + " terminal — a demo shell about me. Nothing real runs here.",
+    "Type " + c("blue", "help") + " to see what you can do, or tap a command below.",
+    "",
+  ]);
+  const deep = new URLSearchParams(location.search).get("cmd");
+  if (deep) exec(deep.slice(0, 80));
+  input.focus();
+})();
+</script>
+</body>
+</html>
