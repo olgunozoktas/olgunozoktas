@@ -32,7 +32,7 @@
 
 ## 🧠 AI-first, engineer-verified
 
-AI agents write most of my code now. Eight years of writing it by hand is how I know when they get it wrong.
+I ship with AI coding agents every day, and I own the result. **8+ years of writing, reviewing, debugging and tracing production code by hand** mean I can direct agents precisely, catch what they get wrong, and follow a bug down to its root cause instead of patching the symptom.
 
 | | |
 |---|---|
@@ -44,8 +44,6 @@ AI agents write most of my code now. Eight years of writing it by hand is how I 
 ---
 
 ## 🤝 Work with me
-
-Where I'm most useful:
 
 | | |
 |---|---|
