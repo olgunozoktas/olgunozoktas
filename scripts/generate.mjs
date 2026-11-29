@@ -289,7 +289,7 @@ function heroSvg(data, t, dark) {
 <text x="40" y="200" fill="${t.muted}" font-size="14">8+ years shipping systems for 30,000+ users.</text>
 ${chipEls.join("")}
 <circle cx="46" cy="${h - 26}" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
-<text x="58" y="${h - 22}" fill="${t.muted}" font-size="12">Turkcell · building main.app · Istanbul</text>
+<text x="58" y="${h - 22}" fill="${t.muted}" font-size="12">Northern Cyprus Turkcell · building main.app · Istanbul</text>
 <rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="10" fill="${dark ? "#010409" : "#ffffff"}" stroke="${t.border}"/>
 <circle cx="${tx + 18}" cy="${ty + 18}" r="5" fill="#ff5f57"/><circle cx="${tx + 34}" cy="${ty + 18}" r="5" fill="#febc2e"/><circle cx="${tx + 50}" cy="${ty + 18}" r="5" fill="#28c840"/>
 <text x="${tx + tw / 2}" y="${ty + 22}" fill="${t.muted}" font-size="11" text-anchor="middle" ${MONO}>olgun@github: ~</text>
