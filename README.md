@@ -43,7 +43,9 @@ I ship production code with AI coding agents every day, and I stay accountable f
 
 ---
 
-## 🤝 Work with me
+## 🎯 What I bring to a team
+
+I build the systems a business depends on — the ones that have to stay fast, secure and correct under real traffic. I bring the speed of AI-native development and the judgment of an engineer who has run these systems in production, so you get software that ships quickly and holds up after launch.
 
 | | |
 |---|---|
