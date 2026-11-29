@@ -30,6 +30,19 @@
 
 ---
 
+## 🧠 AI-first, engineer-verified
+
+Companies now need engineers who can direct AI, and who have written enough code by hand to judge what it produces. I do both.
+
+| | |
+|---|---|
+| 🤖 **I direct agents** | Claude Code, Codex and Gemini do the typing; I write the specs, skills and guardrails they work inside |
+| 🔍 **I read what they write** | 8+ years of manual Laravel, PHP, Go and TypeScript means I review agent output like a senior reviewing a pull request |
+| ✅ **Nothing ships on trust** | My own deterministic checkers gate every change — it ships only when every check passes (exit 0) |
+| 🧩 **I teach the agents** | Open-source agent skills, so the next task starts from tested recipes rather than a blank prompt |
+
+---
+
 ## 🤝 Work with me
 
 I take on a small number of projects alongside my role at Northern Cyprus Turkcell. Where I'm most useful:
@@ -38,10 +51,10 @@ I take on a small number of projects alongside my role at Northern Cyprus Turkce
 |---|---|
 | 🏗️ **Laravel & PHP platforms that scale** | CRMs, portals, admin panels and payment flows (Stripe, PayPal, gateways) — the kind I've run for 40,000+ customers |
 | 🛡️ **Security & performance audits** | I run my own deterministic checkers on your codebase — leaky queries, unguarded SQL paths, slow pages — and fix what they find |
-| 🤖 **AI-native delivery** | Agent workflows with Claude Code, Codex and Gemini, MCP servers, AI chatbot and RAG back ends, evals and guardrails |
+| 🤖 **AI-native delivery, human-reviewed** | Agent workflows with Claude Code, Codex and Gemini, MCP servers, AI chatbot and RAG back ends, evals and guardrails — every agent change reviewed by someone who has written this kind of code by hand |
 | ⚡ **Edge apps** | Fast, cheap products on Cloudflare Workers — the same stack behind FindUtils and EmojiFavicons |
 
-**How I work:** AI coding agents at every step, backed by strict automatic checks — a change ships only when every check passes (exit 0).
+**How I work:** AI coding agents at every step, reviewed line by line and backed by strict automatic checks — a change ships only when every check passes (exit 0).
 
 <p>
 <a href="https://olgunozoktas.com/files/Olgun-Ozoktas-Resume.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
@@ -207,7 +220,7 @@ I take on a small number of projects alongside my role at Northern Cyprus Turkce
 
 ## 👨‍💻 About me
 
-Senior full-stack engineer and team lead with **8+ years** of production work in telecom and higher education, and a **Ph.D. candidate** in Computer Engineering. Production taught me what actually breaks — unguarded SQL paths, leaky queries, slow pages, unclear ownership — so today I build with AI coding agents *and* checks that catch those problems before they ship.
+Senior full-stack engineer and team lead with **8+ years** of hand-written production code in telecom and higher education, and a **Ph.D. candidate** in Computer Engineering. Today I direct AI coding agents for most of the typing — and those years of manual coding are why it works: I can read every line an agent writes, spot what's wrong, and decide what ships. Production taught me what actually breaks — unguarded SQL paths, leaky queries, slow pages, unclear ownership — so I pair agents with checks that catch those problems before they reach users.
 
 | **40,000+** | **20,000+** | **+45%** | **4** | **20+** | **100%** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
