@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="130" viewBox="0 0 430 130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316" stop-opacity="0.1"/><stop offset="0.6" stop-color="#f97316" stop-opacity="0"/></linearGradient></defs>
-<rect x="0.5" y="0.5" width="429" height="129" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="1" y="1" width="428" height="128" rx="12" fill="url(#g)"/>
+<rect x="0.5" y="0.5" width="879" height="129" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="1" y="1" width="878" height="128" rx="12" fill="url(#g)"/>
 <rect x="0.5" y="18" width="3" height="94" rx="1.5" fill="#f97316"/>
 <circle cx="44" cy="44" r="22" fill="#f97316" fill-opacity="0.14"/>
 <text x="44" y="52" font-size="22" text-anchor="middle">🧭</text>
 <text x="78" y="41" fill="#1f2328" font-size="17" font-weight="700">Main App</text>
 <text x="78" y="60" fill="#59636e" font-size="12" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">main.app ↗</text>
-<rect x="316.8" y="20" width="95.19999999999999" height="20" rx="10" fill="#f97316"/><text x="364.4" y="34" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.5">BUILDING NOW</text>
-<text x="24" y="94" fill="#1f2328" font-size="13">Find the right app for your problem.</text>
-<text x="24" y="113" fill="#59636e" font-size="12.5">Compare apps across 21 categories, install in one click. · 3,447 apps</text>
+<rect x="766.8" y="20" width="95.19999999999999" height="20" rx="10" fill="#f97316"/><text x="814.4" y="34" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.5">BUILDING NOW</text>
+<text x="24" y="94" fill="#1f2328" font-size="13">Find the right app for your problem — apps, browser extensions and website templates in one place.</text>
+<text x="24" y="113" fill="#59636e" font-size="12.5">Compare 3,447 apps across 21 categories and install in one click. HTMLPick templates now live here too.</text>
 </svg>

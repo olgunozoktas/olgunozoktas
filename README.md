@@ -120,6 +120,11 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <img src="./assets/snake-light.svg" alt="Contribution snake eating this year's graph" width="100%" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2025-dark.svg" />
   <img src="./assets/heatmap-2025-light.svg" alt="2025 contribution heatmap" width="100%" />
 </picture>
