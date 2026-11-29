@@ -16,14 +16,13 @@
 
 ## 🚀 What I'm building
 
-<a href="https://main.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mainapp-dark.svg" /><img src="./assets/card-mainapp-light.svg" alt="Main App — find the right app for your problem" width="49%" /></picture></a>
+<a href="https://main.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mainapp-dark.svg" /><img src="./assets/card-mainapp-light.svg" alt="Main App — apps, extensions and website templates in one place" width="100%" /></picture></a>
+
 <a href="https://findutils.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-findutils-dark.svg" /><img src="./assets/card-findutils-light.svg" alt="FindUtils — browser tools, one job each" width="49%" /></picture></a>
-
 <a href="https://emojifavicons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-emojifavicons-dark.svg" /><img src="./assets/card-emojifavicons-light.svg" alt="EmojiFavicons — any emoji as a favicon" width="49%" /></picture></a>
-<a href="https://datavisitors.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-datavisitors-dark.svg" /><img src="./assets/card-datavisitors-light.svg" alt="DataVisitors — analytics for websites, apps and servers" width="49%" /></picture></a>
 
+<a href="https://datavisitors.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-datavisitors-dark.svg" /><img src="./assets/card-datavisitors-light.svg" alt="DataVisitors — analytics for websites, apps and servers" width="49%" /></picture></a>
 <a href="https://olgunozoktas.com/assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" /><img src="./assets/card-portfolio-light.svg" alt="olgunozoktas.com — portfolio and AI assistant" width="49%" /></picture></a>
-<a href="https://htmlpick.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-htmlpick-dark.svg" /><img src="./assets/card-htmlpick-light.svg" alt="HTMLPick — website templates" width="49%" /></picture></a>
 
 <sub>Also: <a href="https://seeranks.com">SeeRanks</a> (product discovery board) · <a href="https://towerscore.site">TowerScore</a> (stack-the-skyline game)</sub>
 
@@ -102,11 +101,6 @@
   <img src="./assets/languages-light.svg" alt="Languages" width="100%" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-  <img src="./assets/snake-light.svg" alt="Contribution snake" width="100%" />
-</picture>
-
 </div>
 
 ### 🗓️ Every year on GitHub
@@ -114,65 +108,6 @@
 <div align="center">
 
 <!-- HEATMAPS:START -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2026-dark.svg" />
-  <img src="./assets/heatmap-2026-light.svg" alt="2026 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-  <img src="./assets/snake-light.svg" alt="Contribution snake eating this year's graph" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2025-dark.svg" />
-  <img src="./assets/heatmap-2025-light.svg" alt="2025 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2024-dark.svg" />
-  <img src="./assets/heatmap-2024-light.svg" alt="2024 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2023-dark.svg" />
-  <img src="./assets/heatmap-2023-light.svg" alt="2023 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2022-dark.svg" />
-  <img src="./assets/heatmap-2022-light.svg" alt="2022 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2021-dark.svg" />
-  <img src="./assets/heatmap-2021-light.svg" alt="2021 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2020-dark.svg" />
-  <img src="./assets/heatmap-2020-light.svg" alt="2020 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2019-dark.svg" />
-  <img src="./assets/heatmap-2019-light.svg" alt="2019 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2018-dark.svg" />
-  <img src="./assets/heatmap-2018-light.svg" alt="2018 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2017-dark.svg" />
-  <img src="./assets/heatmap-2017-light.svg" alt="2017 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2016-dark.svg" />
-  <img src="./assets/heatmap-2016-light.svg" alt="2016 contribution heatmap" width="100%" />
-</picture>
 <!-- HEATMAPS:END -->
 
 <sub>Heatmaps, stats and the snake are regenerated daily by a <a href="./.github/workflows/profile.yml">GitHub Action</a> from the GitHub API.</sub>
@@ -184,7 +119,7 @@
 ## 👨‍💻 About me
 
 - **Senior Software Engineer & Team Lead** at **Turkcell Northern Cyprus** (Lifecell Digital, CRM team) — leading a team of 4 since Dec 2024
-- Currently building **[Main App](https://main.app)** — a reviewed directory of 3,447 apps and extensions to compare and install
+- Currently building **[Main App](https://main.app)** — a reviewed directory of 3,447 apps, extensions and website templates (HTMLPick is now part of it)
 - **8+ years** shipping production systems; built platforms for **30,000+ concurrent users** with up to **40% performance gains**
 - **Ph.D. Candidate** in Computer Engineering, researching blockchain systems · MSc
 - **100% Job Success** on Upwork — enterprise CRMs, education platforms, PDF analytics
