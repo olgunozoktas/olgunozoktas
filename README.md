@@ -123,6 +123,10 @@
   <img src="./assets/heatmap-2025-light.svg" alt="2025 contribution heatmap" width="100%" />
 </picture>
 
+<details>
+<summary><b>Show earlier years (2016–2024)</b></summary>
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2024-dark.svg" />
   <img src="./assets/heatmap-2024-light.svg" alt="2024 contribution heatmap" width="100%" />
@@ -167,6 +171,8 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2016-dark.svg" />
   <img src="./assets/heatmap-2016-light.svg" alt="2016 contribution heatmap" width="100%" />
 </picture>
+
+</details>
 <!-- HEATMAPS:END -->
 
 <sub>Heatmaps, stats and the snake are regenerated daily by a <a href="./.github/workflows/profile.yml">GitHub Action</a> from the GitHub API.</sub>
