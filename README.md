@@ -1,4 +1,4 @@
-<a href="https://olgunozoktas.com">
+<a href="https://olgunozoktas.github.io/olgunozoktas/terminal/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <img src="./assets/hero-light.svg" alt="Olgun Özoktaş — Senior Software Engineer and Team Lead. Building main.app, FindUtils, EmojiFavicons and DataVisitors." width="100%" />
@@ -6,6 +6,7 @@
 </a>
 
 <p align="center">
+  <a href="https://olgunozoktas.github.io/olgunozoktas/terminal/"><b>💻 Try my terminal</b></a> &nbsp;·&nbsp;
   <a href="https://olgunozoktas.com"><b>🌐 olgunozoktas.com</b></a> &nbsp;·&nbsp;
   <a href="https://olgunozoktas.com/assistant"><b>🤖 Ask my AI assistant</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/olgunozoktas"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
@@ -25,6 +26,100 @@
 <a href="https://olgunozoktas.com/assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" /><img src="./assets/card-portfolio-light.svg" alt="olgunozoktas.com — portfolio and AI assistant" width="49%" /></picture></a>
 
 <sub>Also: <a href="https://seeranks.com">SeeRanks</a> (product discovery board) · <a href="https://towerscore.site">TowerScore</a> (stack-the-skyline game)</sub>
+
+---
+
+## 💻 Terminal
+
+Click a command to run it — or **[open the real interactive terminal →](https://olgunozoktas.github.io/olgunozoktas/terminal/)** and type `ls`, `cat`, `neofetch`, `open main.app`…
+
+<details>
+<summary><code>olgun@github:~$ whoami</code></summary>
+
+```text
+olgun — senior software engineer · team lead @ Northern Cyprus Turkcell
+        ph.d. candidate · building main.app
+```
+
+</details>
+
+<details>
+<summary><code>olgun@github:~$ cat about.txt</code></summary>
+
+```text
+Olgun Özoktaş
+Senior Software Engineer & Team Lead · Ph.D. candidate in Computer Engineering · MSc
+
+8+ years shipping production systems. Leading a team of 4 on high-volume CRM
+systems at Northern Cyprus Turkcell (Lifecell Digital) since Dec 2024.
+Built platforms for 30,000+ concurrent users with up to 40% performance gains.
+100% Job Success on Upwork — enterprise CRMs, education platforms, PDF analytics.
+```
+
+</details>
+
+<details>
+<summary><code>olgun@github:~$ ls products/</code></summary>
+
+```text
+main.app            3,447 apps   ← building now (HTMLPick lives here too)
+findutils.com       463 tools
+emojifavicons.com   3,773 emojis
+datavisitors.com    waitlist open
+```
+
+</details>
+
+<details>
+<summary><code>olgun@github:~$ ls packages/</code></summary>
+
+```text
+laravel-security-check     composer require olgunozoktas/laravel-security-check
+laravel-page-performance   composer require olgunozoktas/laravel-page-performance
+laravel-trusted-devices    composer require olgunozoktas/laravel-trusted-devices
+```
+
+</details>
+
+<details>
+<summary><code>olgun@github:~$ cat skills.txt</code></summary>
+
+```text
+backend   PHP · Laravel · Livewire · Go · Node.js · Python · FastAPI
+frontend  React · TypeScript · Astro · Next.js · Alpine.js · Tailwind CSS
+data      MySQL · PostgreSQL · Oracle SQL · Redis
+infra     Cloudflare Workers · Docker · Linux · Nginx · Red Hat
+research  Blockchain systems (Ph.D.)
+```
+
+</details>
+
+<details>
+<summary><code>olgun@github:~$ neofetch</code></summary>
+
+```text
+   ___  _                     olgun@github
+  / _ \| | __ _ _   _ _ __    -------------------
+ | | | | |/ _` | | | | '_ \   Host:     Northern Cyprus Turkcell
+ | |_| | | (_| | |_| | | | |  Role:     Senior Software Engineer & Team Lead
+  \___/|_|\__, |\__,_|_| |_|  Shell:    php artisan, go, node
+          |___/               Projects: main.app, FindUtils, EmojiFavicons, DataVisitors
+                              Research: Blockchain (Ph.D.)
+```
+
+</details>
+
+<details>
+<summary><code>olgun@github:~$ cat contact.txt</code></summary>
+
+```text
+web        olgunozoktas.com
+assistant  olgunozoktas.com/assistant   ← AI that knows my work
+linkedin   linkedin.com/in/olgunozoktas
+email      olgun_ozoktas@hotmail.com
+```
+
+</details>
 
 ---
 
