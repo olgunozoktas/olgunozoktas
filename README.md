@@ -1,67 +1,31 @@
-<div align="center">
+<a href="https://olgunozoktas.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <img src="./assets/hero-light.svg" alt="Olgun Özoktaş — Senior Software Engineer and Team Lead. Building main.app, FindUtils, EmojiFavicons and DataVisitors." width="100%" />
+  </picture>
+</a>
 
-# Hi, I'm Olgun Özoktaş 👋
-
-<a href="https://olgunozoktas.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=34&lines=Senior+Software+Engineer+%C2%B7+Team+Lead+%C2%B7+Ph.D.+Candidate;Building+FindUtils%3A+460%2B+free+browser+tools;Shipping+DataVisitors+%C2%B7+EmojiFavicons+%C2%B7+open-source+Laravel+packages;8%2B+years+of+production+systems+at+scale" alt="Senior Software Engineer · Team Lead · Ph.D. Candidate" /></a>
-
-<p>
-<a href="https://olgunozoktas.com"><img src="https://img.shields.io/badge/olgunozoktas.com-Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://findutils.com"><img src="https://img.shields.io/badge/findutils.com-460%2B_tools-1f6feb?style=for-the-badge&logo=cloudflare&logoColor=white" alt="FindUtils" /></a>
-<a href="https://datavisitors.com"><img src="https://img.shields.io/badge/datavisitors.com-Analytics-8250df?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="DataVisitors" /></a>
-<a href="https://emojifavicons.com"><img src="https://img.shields.io/badge/emojifavicons.com-3%2C773_emojis-f59e0b?style=for-the-badge&logoColor=white" alt="EmojiFavicons" /></a>
+<p align="center">
+  <a href="https://olgunozoktas.com"><b>🌐 olgunozoktas.com</b></a> &nbsp;·&nbsp;
+  <a href="https://olgunozoktas.com/assistant"><b>🤖 Ask my AI assistant</b></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/olgunozoktas"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.upwork.com/freelancers/olgunozoktas"><b>✅ Upwork (100% JSS)</b></a> &nbsp;·&nbsp;
+  <a href="https://packagist.org/packages/olgunozoktas/"><b>📦 Packagist</b></a> &nbsp;·&nbsp;
+  <a href="mailto:olgun_ozoktas@hotmail.com"><b>✉️ Email</b></a>
 </p>
-
-<p>
-<a href="https://olgunozoktas.com/assistant"><img src="https://img.shields.io/badge/AI_Assistant-Ask_about_my_work-7c3aed?style=flat-square&logo=openai&logoColor=white" alt="AI Assistant" /></a>
-<a href="https://linkedin.com/in/olgunozoktas"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.upwork.com/freelancers/olgunozoktas"><img src="https://img.shields.io/badge/Upwork-100%25_Job_Success-6FDA44?style=flat-square&logo=upwork&logoColor=white" alt="Upwork" /></a>
-<a href="https://packagist.org/packages/olgunozoktas/"><img src="https://img.shields.io/badge/Packagist-olgunozoktas-F28D1A?style=flat-square&logo=packagist&logoColor=white" alt="Packagist" /></a>
-<a href="mailto:olgun_ozoktas@hotmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=olgunozoktas&style=flat-square&color=58a6ff&label=Profile+views" alt="Profile views" />
-</p>
-
-</div>
-
----
 
 ## 🚀 What I'm building
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://main.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mainapp-dark.svg" /><img src="./assets/card-mainapp-light.svg" alt="Main App — find the right app for your problem" width="49%" /></picture></a>
+<a href="https://findutils.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-findutils-dark.svg" /><img src="./assets/card-findutils-light.svg" alt="FindUtils — browser tools, one job each" width="49%" /></picture></a>
 
-### 🌐 [olgunozoktas.com](https://olgunozoktas.com)
-My portfolio: experience, projects and writing — plus an **[AI assistant](https://olgunozoktas.com/assistant)** you can ask anything about my work.
+<a href="https://emojifavicons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-emojifavicons-dark.svg" /><img src="./assets/card-emojifavicons-light.svg" alt="EmojiFavicons — any emoji as a favicon" width="49%" /></picture></a>
+<a href="https://datavisitors.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-datavisitors-dark.svg" /><img src="./assets/card-datavisitors-light.svg" alt="DataVisitors — analytics for websites, apps and servers" width="49%" /></picture></a>
 
-</td>
-<td width="50%" valign="top">
+<a href="https://olgunozoktas.com/assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" /><img src="./assets/card-portfolio-light.svg" alt="olgunozoktas.com — portfolio and AI assistant" width="49%" /></picture></a>
+<a href="https://htmlpick.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-htmlpick-dark.svg" /><img src="./assets/card-htmlpick-light.svg" alt="HTMLPick — website templates" width="49%" /></picture></a>
 
-### ⚡ [FindUtils](https://findutils.com)
-**460+ free browser tools, one job each** — dev tools, converters, generators, calculators, security and SEO. Runs client-side, no account needed.
-[Tool API](https://findutils.com/api/docs/) · [MCP server](https://findutils.com/mcp/) · [open repo](https://github.com/olgunozoktas/findutils-tools)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 [DataVisitors](https://datavisitors.com)
-**Software analytics for websites, apps and servers** — retention cohorts, funnels, custom events and AI explanations in one overview. Waitlist open.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎯 [EmojiFavicons](https://emojifavicons.com)
-**Any of 3,773 emojis as an SVG favicon from one `<link>` tag.** Plus badges, OG images, cursors, a JS SDK and a search API.
-```html
-<link rel="icon" href="https://emojifavicons.com/rocket">
-```
-
-</td>
-</tr>
-</table>
-
-<sub>Also from the same family: <a href="https://htmlpick.com">HTMLPick</a> (website templates from independent creators) · <a href="https://seeranks.com">SeeRanks</a> (product discovery board) · <a href="https://towerscore.site">TowerScore</a> (stack-the-skyline game)</sub>
+<sub>Also: <a href="https://seeranks.com">SeeRanks</a> (product discovery board) · <a href="https://towerscore.site">TowerScore</a> (stack-the-skyline game)</sub>
 
 ---
 
@@ -150,60 +114,6 @@ My portfolio: experience, projects and writing — plus an **[AI assistant](http
 <div align="center">
 
 <!-- HEATMAPS:START -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2026-dark.svg" />
-  <img src="./assets/heatmap-2026-light.svg" alt="2026 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2025-dark.svg" />
-  <img src="./assets/heatmap-2025-light.svg" alt="2025 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2024-dark.svg" />
-  <img src="./assets/heatmap-2024-light.svg" alt="2024 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2023-dark.svg" />
-  <img src="./assets/heatmap-2023-light.svg" alt="2023 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2022-dark.svg" />
-  <img src="./assets/heatmap-2022-light.svg" alt="2022 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2021-dark.svg" />
-  <img src="./assets/heatmap-2021-light.svg" alt="2021 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2020-dark.svg" />
-  <img src="./assets/heatmap-2020-light.svg" alt="2020 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2019-dark.svg" />
-  <img src="./assets/heatmap-2019-light.svg" alt="2019 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2018-dark.svg" />
-  <img src="./assets/heatmap-2018-light.svg" alt="2018 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2017-dark.svg" />
-  <img src="./assets/heatmap-2017-light.svg" alt="2017 contribution heatmap" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2016-dark.svg" />
-  <img src="./assets/heatmap-2016-light.svg" alt="2016 contribution heatmap" width="100%" />
-</picture>
 <!-- HEATMAPS:END -->
 
 <sub>Heatmaps, stats and the snake are regenerated daily by a <a href="./.github/workflows/profile.yml">GitHub Action</a> from the GitHub API.</sub>
@@ -215,6 +125,7 @@ My portfolio: experience, projects and writing — plus an **[AI assistant](http
 ## 👨‍💻 About me
 
 - **Senior Software Engineer & Team Lead** at **Turkcell Northern Cyprus** (Lifecell Digital, CRM team) — leading a team of 4 since Dec 2024
+- Currently building **[Main App](https://main.app)** — a reviewed directory of 3,447 apps and extensions to compare and install
 - **8+ years** shipping production systems; built platforms for **30,000+ concurrent users** with up to **40% performance gains**
 - **Ph.D. Candidate** in Computer Engineering, researching blockchain systems · MSc
 - **100% Job Success** on Upwork — enterprise CRMs, education platforms, PDF analytics
@@ -247,7 +158,9 @@ My portfolio: experience, projects and writing — plus an **[AI assistant](http
 
 <div align="center">
 
-**[olgunozoktas.com](https://olgunozoktas.com)** · **[FindUtils](https://findutils.com)** · **[DataVisitors](https://datavisitors.com)** · **[EmojiFavicons](https://emojifavicons.com)** · **[LinkedIn](https://linkedin.com/in/olgunozoktas)**
+**[Main App](https://main.app)** · **[olgunozoktas.com](https://olgunozoktas.com)** · **[FindUtils](https://findutils.com)** · **[DataVisitors](https://datavisitors.com)** · **[EmojiFavicons](https://emojifavicons.com)** · **[LinkedIn](https://linkedin.com/in/olgunozoktas)**
+
+<img src="https://komarev.com/ghpvc/?username=olgunozoktas&style=flat-square&color=58a6ff&label=Profile+views" alt="Profile views" />
 
 <sub>Open to interesting collaborations — reach out at <a href="mailto:olgun_ozoktas@hotmail.com">olgun_ozoktas@hotmail.com</a></sub>
 
