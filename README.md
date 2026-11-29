@@ -32,7 +32,7 @@
 
 ## 🧠 AI-first, engineer-verified
 
-Companies now need engineers who can direct AI, and who have written enough code by hand to judge what it produces. I do both.
+AI agents write most of my code now. Eight years of writing it by hand is how I know when they get it wrong.
 
 | | |
 |---|---|
@@ -45,7 +45,7 @@ Companies now need engineers who can direct AI, and who have written enough code
 
 ## 🤝 Work with me
 
-I take on a small number of projects alongside my role at Northern Cyprus Turkcell. Where I'm most useful:
+Where I'm most useful:
 
 | | |
 |---|---|
