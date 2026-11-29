@@ -334,7 +334,11 @@ async function main() {
   }
   const pics = ys.map((y) => picture(`heatmap-${y}`, `${y} contribution heatmap`));
   pics.splice(1, 0, picture("snake", "Contribution snake eating this year's graph"));
-  const block = pics.join("\n\n");
+  const recent = pics.slice(0, 3); // this year, snake, last year
+  const older = pics.slice(3);
+  let block = recent.join("\n\n");
+  if (older.length)
+    block += `\n\n<details>\n<summary><b>Show earlier years (${ys.at(-1)}–${ys[2]})</b></summary>\n<br/>\n\n${older.join("\n\n")}\n\n</details>`;
   const readme = await readFile("README.md", "utf8");
   const next = readme.replace(
     /<!-- HEATMAPS:START -->[\s\S]*?<!-- HEATMAPS:END -->/,
