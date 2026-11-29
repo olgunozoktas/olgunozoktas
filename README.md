@@ -177,7 +177,7 @@
 
 ## 👨‍💻 About me
 
-- **Senior Software Engineer & Team Lead** at **Turkcell Northern Cyprus** (Lifecell Digital, CRM team) — leading a team of 4 since Dec 2024
+- **Senior Software Engineer & Team Lead** at **Northern Cyprus Turkcell** (Lifecell Digital, CRM team) — leading a team of 4 since Dec 2024
 - Currently building **[Main App](https://main.app)** — a reviewed directory of 3,447 apps, extensions and website templates (HTMLPick is now part of it)
 - **8+ years** shipping production systems; built platforms for **30,000+ concurrent users** with up to **40% performance gains**
 - **Ph.D. Candidate** in Computer Engineering, researching blockchain systems · MSc
