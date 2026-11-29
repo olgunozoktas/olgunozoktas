@@ -319,6 +319,46 @@ ${p.tag ? `<rect x="${w - 18 - tagW}" y="20" width="${tagW}" height="20" rx="10"
 </svg>`;
 }
 
+// ---------- Tech stack card ----------
+const STACK = [
+  ["AI & agents", "#d97757", [["Claude", "#d97757"], ["Claude Code", "#d97757"], ["Codex", "#10a37f"], ["Gemini", "#8e75b2"], ["Antigravity", "#4285f4"], ["Grok", "#9ca3af"], ["GitHub Copilot", "#6e7681"], ["Cursor", "#9ca3af"], ["MCP", "#58a6ff"]]],
+  ["Backend", "#ff2d20", [["PHP", "#777bb4"], ["Laravel", "#ff2d20"], ["Livewire", "#fb70a9"], ["Go", "#00add8"], ["Node.js", "#5fa04e"], ["Python", "#3776ab"], ["FastAPI", "#009688"]]],
+  ["Frontend", "#61dafb", [["React", "#61dafb"], ["TypeScript", "#3178c6"], ["Astro", "#bc52ee"], ["Next.js", "#9ca3af"], ["Inertia", "#9553e9"], ["Alpine.js", "#8bc0d0"], ["Tailwind CSS", "#06b6d4"]]],
+  ["Data", "#336791", [["MySQL", "#4479a1"], ["PostgreSQL", "#336791"], ["Oracle SQL", "#f80000"], ["SQLite", "#0f80cc"], ["Redis", "#dc382d"], ["Vector DBs", "#a371f7"]]],
+  ["Infra & ops", "#f38020", [["Cloudflare Workers", "#f38020"], ["Docker", "#2496ed"], ["Linux", "#fcc624"], ["Red Hat", "#ee0000"], ["Nginx", "#009639"], ["Grafana", "#f46800"], ["GitLab", "#fc6d26"]]],
+];
+
+function stackSvg(t, dark) {
+  const w = 880, padX = 28, labelW = 150, chipH = 26, gapX = 8, gapY = 10, rowGap = 18;
+  const chipBg = dark ? "#161b22" : "#f6f8fa";
+  let y = 64;
+  const rows = STACK.map(([label, color, items], ri) => {
+    const out = [];
+    let x = padX + labelW, rowTop = y;
+    for (const [name, c] of items) {
+      const cw = name.length * 7.1 + 34;
+      if (x + cw > w - padX) { x = padX + labelW; y += chipH + gapY; }
+      out.push(`<rect x="${x}" y="${y}" width="${cw}" height="${chipH}" rx="13" fill="${chipBg}" stroke="${t.border}"/>` +
+        `<circle cx="${x + 14}" cy="${y + chipH / 2}" r="4" fill="${c}"/>` +
+        `<text x="${x + 24}" y="${y + 17}" fill="${t.text}" font-size="12.5">${esc(name)}</text>`);
+      x += cw + gapX;
+    }
+    const rowH = y + chipH - rowTop;
+    const head = `<rect x="${padX}" y="${rowTop + rowH / 2 - 9}" width="3" height="18" rx="1.5" fill="${color}"/>` +
+      `<text x="${padX + 14}" y="${rowTop + rowH / 2 + 5}" fill="${t.text}" font-size="13.5" font-weight="700">${esc(label)}</text>`;
+    const sep = ri < STACK.length - 1 ? `<line x1="${padX}" y1="${y + chipH + rowGap / 2}" x2="${w - padX}" y2="${y + chipH + rowGap / 2}" stroke="${t.border}" stroke-dasharray="2 4"/>` : "";
+    y += chipH + rowGap;
+    return head + out.join("") + sep;
+  });
+  const h = y + 8;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" ${FONT}>
+<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="12" fill="${t.bg}" stroke="${t.border}"/>
+<text x="${padX}" y="38" fill="${t.text}" font-size="16" font-weight="700">What I build with</text>
+<text x="${w - padX}" y="38" fill="${t.muted}" font-size="12" text-anchor="end">AI agents at every step · deterministic checks before every merge</text>
+${rows.join("\n")}
+</svg>`;
+}
+
 async function main() {
   if (!TOKEN && !MOCK) throw new Error("GITHUB_TOKEN is required");
   const data = await loadData();
@@ -330,6 +370,7 @@ async function main() {
     await writeFile(`${OUT}/years-${name}.svg`, yearsSvg(data, t));
     await writeFile(`${OUT}/languages-${name}.svg`, languagesSvg(data, t));
     await writeFile(`${OUT}/hero-${name}.svg`, heroSvg(data, t, name === "dark"));
+    await writeFile(`${OUT}/stack-${name}.svg`, stackSvg(t, name === "dark"));
     for (const p of PRODUCTS) await writeFile(`${OUT}/card-${p.slug}-${name}.svg`, cardSvg(p, t, name === "dark"));
   }
   const pics = ys.map((y) => picture(`heatmap-${y}`, `${y} contribution heatmap`));
