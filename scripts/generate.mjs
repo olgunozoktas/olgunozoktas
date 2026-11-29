@@ -223,6 +223,104 @@ function picture(name, alt) {
 </picture>`;
 }
 
+// ---------- Hero banner and product cards ----------
+// Edit these to change what the hero and product cards say.
+const PRODUCTS = [
+  { slug: "mainapp", name: "Main App", domain: "main.app", emoji: "🧭", color: "#f97316", metric: "3,447 apps", tag: "BUILDING NOW",
+    lines: ["Find the right app for your problem.", "Compare apps across 21 categories, install in one click."] },
+  { slug: "findutils", name: "FindUtils", domain: "findutils.com", emoji: "⚡", color: "#2f81f7", metric: "463 tools",
+    lines: ["Browser tools, one job each.", "REST API and MCP server included."] },
+  { slug: "emojifavicons", name: "EmojiFavicons", domain: "emojifavicons.com", emoji: "🎯", color: "#e3a008", metric: "3,773 emojis",
+    lines: ["Any emoji as a favicon from one <link> tag.", "Plus badges, OG images, cursors and an SDK."] },
+  { slug: "datavisitors", name: "DataVisitors", domain: "datavisitors.com", emoji: "📊", color: "#a371f7", metric: "Waitlist open",
+    lines: ["Analytics for websites, apps and servers.", "Cohorts, funnels and AI explanations."] },
+  { slug: "portfolio", name: "Olgun Özoktaş", domain: "olgunozoktas.com", emoji: "🌐", color: "#3fb950", metric: "AI assistant",
+    lines: ["Portfolio, projects and experience.", "Ask the assistant anything about my work."] },
+  { slug: "htmlpick", name: "HTMLPick", domain: "htmlpick.com", emoji: "🎨", color: "#db61a2", metric: "Templates",
+    lines: ["Website themes and templates", "from independent creators."] },
+];
+
+const MONO = `font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"`;
+
+function heroSvg(data, t, dark) {
+  const ys = Object.keys(data.years).sort();
+  const total = ys.reduce((s, y) => s + data.years[y].totalContributions, 0);
+  const repos = data.user.repositories.totalCount;
+  const w = 880, h = 330;
+  const bg2 = dark ? "#161b22" : "#f6f8fa";
+  const chips = ["Laravel", "Livewire", "React", "TypeScript", "Go", "Cloudflare Workers"];
+  let cx = 40, cy = 222;
+  const chipEls = chips.map((c) => {
+    const cw = c.length * 7 + 22;
+    if (cx + cw > 440) { cx = 40; cy += 32; }
+    const el = `<rect x="${cx}" y="${cy}" width="${cw}" height="24" rx="12" fill="${dark ? "#21262d" : "#ffffff"}" stroke="${t.border}"/><text x="${cx + cw / 2}" y="${cy + 16}" fill="${t.text}" font-size="11.5" text-anchor="middle">${esc(c)}</text>`;
+    cx += cw + 8;
+    return el;
+  });
+  // terminal
+  const tx = 470, ty = 34, tw = 380, th = 262;
+  const term = [
+    ["$ whoami", t.accent],
+    ["senior engineer · team lead · ph.d. candidate", t.text],
+    ["$ ls ~/products", t.accent],
+    ...PRODUCTS.slice(0, 4).map((p) => [`${p.domain.padEnd(19, " ")}${p.metric}`, t.text]),
+    ["$ git log --since=2016 --oneline | wc -l", t.accent],
+    [`${fmt(total)} contributions · ${repos} public repos`, t.levels[4] === "#39d353" ? "#3fb950" : "#1a7f37"],
+  ];
+  const lineEls = term.map(([s, c], i) => {
+    const y = ty + 58 + i * 20;
+    const begin = (0.4 + i * 0.45).toFixed(2);
+    return `<text x="${tx + 18}" y="${y}" fill="${c}" font-size="12.5" ${MONO} xml:space="preserve" opacity="0">${esc(s)}<animate attributeName="opacity" from="0" to="1" begin="${begin}s" dur="0.25s" fill="freeze"/></text>`;
+  });
+  const cursorY = ty + 58 + term.length * 20 - 11;
+  const cursorBegin = (0.4 + term.length * 0.45).toFixed(2);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" ${FONT}>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.bg}"/><stop offset="1" stop-color="${bg2}"/></linearGradient>
+  <radialGradient id="glow" cx="0.18" cy="0.2" r="0.6"><stop offset="0" stop-color="${t.accent}" stop-opacity="${dark ? 0.22 : 0.12}"/><stop offset="1" stop-color="${t.accent}" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="${t.border}" opacity="0.6"/></pattern>
+  <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="${t.text}"/><stop offset="1" stop-color="${t.accent}"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="14" fill="url(#bg)" stroke="${t.border}"/>
+<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="14" fill="url(#dots)"/>
+<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="14" fill="url(#glow)"/>
+<text x="40" y="72" fill="${t.muted}" font-size="13" ${MONO} letter-spacing="2">HI, I'M</text>
+<text x="40" y="116" fill="url(#name)" font-size="40" font-weight="800">Olgun Özoktaş</text>
+<text x="40" y="150" fill="${t.text}" font-size="17" font-weight="600">Senior Software Engineer &amp; Team Lead</text>
+<text x="40" y="180" fill="${t.muted}" font-size="14">I build products that do one job well —</text>
+<text x="40" y="200" fill="${t.muted}" font-size="14">8+ years shipping systems for 30,000+ users.</text>
+${chipEls.join("")}
+<circle cx="46" cy="${h - 26}" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="58" y="${h - 22}" fill="${t.muted}" font-size="12">Turkcell · building main.app · Istanbul</text>
+<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="10" fill="${dark ? "#010409" : "#ffffff"}" stroke="${t.border}"/>
+<circle cx="${tx + 18}" cy="${ty + 18}" r="5" fill="#ff5f57"/><circle cx="${tx + 34}" cy="${ty + 18}" r="5" fill="#febc2e"/><circle cx="${tx + 50}" cy="${ty + 18}" r="5" fill="#28c840"/>
+<text x="${tx + tw / 2}" y="${ty + 22}" fill="${t.muted}" font-size="11" text-anchor="middle" ${MONO}>olgun@github: ~</text>
+<line x1="${tx}" y1="${ty + 34}" x2="${tx + tw}" y2="${ty + 34}" stroke="${t.border}"/>
+${lineEls.join("\n")}
+<rect x="${tx + 18}" y="${cursorY}" width="8" height="14" fill="${t.accent}" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1s" begin="${cursorBegin}s" repeatCount="indefinite"/></rect>
+</svg>`;
+}
+
+function cardSvg(p, t, dark) {
+  const w = 430, h = 130;
+  const tagW = p.tag ? p.tag.length * 6.6 + 16 : 0;
+  const mW = p.metric.length * 7 + 20;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" ${FONT}>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${p.color}" stop-opacity="${dark ? 0.16 : 0.1}"/><stop offset="0.6" stop-color="${p.color}" stop-opacity="0"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="12" fill="${t.bg}" stroke="${t.border}"/>
+<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="12" fill="url(#g)"/>
+<rect x="0.5" y="18" width="3" height="${h - 36}" rx="1.5" fill="${p.color}"/>
+<circle cx="44" cy="44" r="22" fill="${p.color}" fill-opacity="${dark ? 0.18 : 0.14}"/>
+<text x="44" y="52" font-size="22" text-anchor="middle">${p.emoji}</text>
+<text x="78" y="41" fill="${t.text}" font-size="17" font-weight="700">${esc(p.name)}</text>
+<text x="78" y="60" fill="${t.muted}" font-size="12" ${MONO}>${esc(p.domain)} ↗</text>
+${p.tag ? `<rect x="${w - 18 - tagW}" y="20" width="${tagW}" height="20" rx="10" fill="${p.color}"/><text x="${w - 18 - tagW / 2}" y="34" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.5">${esc(p.tag)}</text>` :
+  `<rect x="${w - 18 - mW}" y="20" width="${mW}" height="20" rx="10" fill="none" stroke="${p.color}"/><text x="${w - 18 - mW / 2}" y="34" fill="${p.color}" font-size="11" font-weight="600" text-anchor="middle">${esc(p.metric)}</text>`}
+<text x="24" y="94" fill="${t.text}" font-size="13">${esc(p.lines[0])}</text>
+<text x="24" y="113" fill="${t.muted}" font-size="12.5">${esc(p.lines[1])}${p.tag ? ` · ${esc(p.metric)}` : ""}</text>
+</svg>`;
+}
+
 async function main() {
   if (!TOKEN && !MOCK) throw new Error("GITHUB_TOKEN is required");
   const data = await loadData();
@@ -233,6 +331,8 @@ async function main() {
     await writeFile(`${OUT}/stats-${name}.svg`, statsSvg(data, t));
     await writeFile(`${OUT}/years-${name}.svg`, yearsSvg(data, t));
     await writeFile(`${OUT}/languages-${name}.svg`, languagesSvg(data, t));
+    await writeFile(`${OUT}/hero-${name}.svg`, heroSvg(data, t, name === "dark"));
+    for (const p of PRODUCTS) await writeFile(`${OUT}/card-${p.slug}-${name}.svg`, cardSvg(p, t, name === "dark"));
   }
   const block = ys.map((y) => picture(`heatmap-${y}`, `${y} contribution heatmap`)).join("\n\n");
   const readme = await readFile("README.md", "utf8");
