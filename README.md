@@ -32,7 +32,7 @@
 
 ## 🧠 AI-first, engineer-verified
 
-I ship production code with AI coding agents every day, and I stay accountable for every line that merges. That works because of **8+ years of writing, reviewing, debugging and tracing production systems by hand** — Laravel and PHP back ends, Go and TypeScript services, Oracle SQL procedures and payment gateways. I write the specs and constraints agents work inside, review their diffs for N+1 queries, SQL injection paths and slow endpoints, trace failures through logs, query logs and stack traces to the root cause, and gate every merge with AST-based static checks in CI.
+I build and ship production software with AI coding agents every day, held to the same quality bar as hand-written code. That works because of **8+ years of writing, reviewing, debugging and tracing production systems by hand** — Laravel and PHP back ends, Go and TypeScript services, Oracle SQL procedures and payment gateways. I write the specs and constraints agents work inside, review their diffs for N+1 queries, SQL injection paths and slow endpoints, trace failures through logs, query logs and stack traces to the root cause, and gate every merge with AST-based static checks in CI.
 
 | | |
 |---|---|
