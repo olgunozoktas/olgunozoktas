@@ -333,12 +333,12 @@ async function main() {
     for (const p of PRODUCTS) await writeFile(`${OUT}/card-${p.slug}-${name}.svg`, cardSvg(p, t, name === "dark"));
   }
   const pics = ys.map((y) => picture(`heatmap-${y}`, `${y} contribution heatmap`));
-  pics.splice(1, 0, picture("snake", "Contribution snake eating this year's graph"));
-  const recent = pics.slice(0, 3); // this year, snake, last year
-  const older = pics.slice(3);
+  const recent = pics.slice(0, 2); // this year and last year
+  const older = pics.slice(2);
   let block = recent.join("\n\n");
   if (older.length)
     block += `\n\n<details>\n<summary><b>Show earlier years (${ys.at(-1)}–${ys[2]})</b></summary>\n<br/>\n\n${older.join("\n\n")}\n\n</details>`;
+  block += `\n\n${picture("snake", "Contribution snake eating this year's graph")}`;
   const readme = await readFile("README.md", "utf8");
   const next = readme.replace(
     /<!-- HEATMAPS:START -->[\s\S]*?<!-- HEATMAPS:END -->/,
