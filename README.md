@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://olgunozoktas.github.io/olgunozoktas/terminal/"><b>💻 Try my terminal</b></a> &nbsp;·&nbsp;
   <a href="https://olgunozoktas.com"><b>🌐 olgunozoktas.com</b></a> &nbsp;·&nbsp;
+  <a href="https://olgunozoktas.com/files/Olgun-Ozoktas-Resume.pdf"><b>📄 CV</b></a> &nbsp;·&nbsp;
   <a href="https://olgunozoktas.com/assistant"><b>🤖 Ask my AI assistant</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/olgunozoktas"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://www.upwork.com/freelancers/olgunozoktas"><b>✅ Upwork (100% JSS)</b></a> &nbsp;·&nbsp;
@@ -29,97 +30,25 @@
 
 ---
 
-## 💻 Terminal
+## 🤝 Work with me
 
-Click a command to run it — or **[open the real interactive terminal →](https://olgunozoktas.github.io/olgunozoktas/terminal/)** and type `ls`, `cat`, `neofetch`, `open main.app`…
+I take on a small number of projects alongside my role at Northern Cyprus Turkcell. Where I'm most useful:
 
-<details>
-<summary><code>olgun@github:~$ whoami</code></summary>
+| | |
+|---|---|
+| 🏗️ **Laravel & PHP platforms that scale** | CRMs, portals, admin panels and payment flows (Stripe, PayPal, gateways) — the kind I've run for 40,000+ customers |
+| 🛡️ **Security & performance audits** | I run my own deterministic checkers on your codebase — leaky queries, unguarded SQL paths, slow pages — and fix what they find |
+| 🤖 **AI-native delivery** | Agent workflows with Claude Code, Codex and Gemini, MCP servers, AI chatbot and RAG back ends, evals and guardrails |
+| ⚡ **Edge apps** | Fast, cheap products on Cloudflare Workers — the same stack behind FindUtils and EmojiFavicons |
 
-```text
-olgun — senior software engineer · team lead @ Northern Cyprus Turkcell
-        ph.d. candidate · building main.app
-```
+**How I work:** AI coding agents at every step, backed by strict automatic checks — a change ships only when every check passes (exit 0).
 
-</details>
-
-<details>
-<summary><code>olgun@github:~$ cat about.txt</code></summary>
-
-```text
-Olgun Özoktaş
-Senior Software Engineer & Team Lead · Ph.D. candidate in Computer Engineering · MSc
-
-8+ years shipping production systems. Leading a team of 4 on high-volume CRM
-systems at Northern Cyprus Turkcell (Lifecell Digital) since Dec 2024.
-Built platforms for 30,000+ concurrent users with up to 40% performance gains.
-100% Job Success on Upwork — enterprise CRMs, education platforms, PDF analytics.
-```
-
-</details>
-
-<details>
-<summary><code>olgun@github:~$ ls products/</code></summary>
-
-```text
-main.app            3,447 apps   ← building now (HTMLPick lives here too)
-findutils.com       463 tools
-emojifavicons.com   3,773 emojis
-datavisitors.com    waitlist open
-```
-
-</details>
-
-<details>
-<summary><code>olgun@github:~$ ls packages/</code></summary>
-
-```text
-laravel-security-check     composer require olgunozoktas/laravel-security-check
-laravel-page-performance   composer require olgunozoktas/laravel-page-performance
-laravel-trusted-devices    composer require olgunozoktas/laravel-trusted-devices
-```
-
-</details>
-
-<details>
-<summary><code>olgun@github:~$ cat skills.txt</code></summary>
-
-```text
-backend   PHP · Laravel · Livewire · Go · Node.js · Python · FastAPI
-frontend  React · TypeScript · Astro · Next.js · Alpine.js · Tailwind CSS
-data      MySQL · PostgreSQL · Oracle SQL · Redis
-infra     Cloudflare Workers · Docker · Linux · Nginx · Red Hat
-research  Blockchain systems (Ph.D.)
-```
-
-</details>
-
-<details>
-<summary><code>olgun@github:~$ neofetch</code></summary>
-
-```text
-   ___  _                     olgun@github
-  / _ \| | __ _ _   _ _ __    -------------------
- | | | | |/ _` | | | | '_ \   Host:     Northern Cyprus Turkcell
- | |_| | | (_| | |_| | | | |  Role:     Senior Software Engineer & Team Lead
-  \___/|_|\__, |\__,_|_| |_|  Shell:    php artisan, go, node
-          |___/               Projects: main.app, FindUtils, EmojiFavicons, DataVisitors
-                              Research: Blockchain (Ph.D.)
-```
-
-</details>
-
-<details>
-<summary><code>olgun@github:~$ cat contact.txt</code></summary>
-
-```text
-web        olgunozoktas.com
-assistant  olgunozoktas.com/assistant   ← AI that knows my work
-linkedin   linkedin.com/in/olgunozoktas
-email      olgun_ozoktas@hotmail.com
-```
-
-</details>
+<p>
+<a href="https://olgunozoktas.com/files/Olgun-Ozoktas-Resume.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" /></a>
+<a href="https://olgunozoktas.com/assistant"><img src="https://img.shields.io/badge/Ask_my_AI_assistant-7c3aed?style=for-the-badge" alt="Ask my AI assistant" /></a>
+<a href="https://www.upwork.com/freelancers/olgunozoktas"><img src="https://img.shields.io/badge/Hire_on_Upwork-100%25_JSS-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire on Upwork" /></a>
+<a href="mailto:olgun_ozoktas@hotmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
@@ -278,12 +207,36 @@ email      olgun_ozoktas@hotmail.com
 
 ## 👨‍💻 About me
 
-- **Senior Software Engineer & Team Lead** at **Northern Cyprus Turkcell** (Lifecell Digital, CRM team) — leading a team of 4 since Dec 2024
-- Currently building **[Main App](https://main.app)** — a reviewed directory of 3,447 apps, extensions and website templates (HTMLPick is now part of it)
-- **8+ years** shipping production systems; built platforms for **30,000+ concurrent users** with up to **40% performance gains**
-- **Ph.D. Candidate** in Computer Engineering, researching blockchain systems · MSc
-- **100% Job Success** on Upwork — enterprise CRMs, education platforms, PDF analytics
-- Past work: **Docujar** (PDF engagement analytics with custom heatmaps and an AI chatbot) and a **university CRM** serving 20,000+ students and staff
+Senior full-stack engineer and team lead with **8+ years** of production work in telecom and higher education, and a **Ph.D. candidate** in Computer Engineering. Production taught me what actually breaks — unguarded SQL paths, leaky queries, slow pages, unclear ownership — so today I build with AI coding agents *and* checks that catch those problems before they ship.
+
+| **40,000+** | **20,000+** | **+45%** | **4** | **20+** | **100%** |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| customers on the CRM I work on | students & staff on platforms I built | system payments after my gateway work | developers I lead | freelance projects shipped | client satisfaction on Upwork |
+
+### 💼 Experience
+
+**Senior Software Engineer & Team Lead** · Northern Cyprus Turkcell — Lifecell Digital, CRM team · *Oct 2021 – now*
+- Leading a team of 4 developers since Dec 2024 on high-volume CRM systems (40,000+ customers, 1,000+ active users)
+- Integrated Oracle SQL procedures and payment gateways that **raised system payments by 45%**
+- Python & Node.js tooling for CPE management and base-station monitoring (Graylog, Grafana)
+
+**Senior Software Engineer** · Cyprus International University · *2019 – 2021*
+- Dormitory Management, HR Portal, Decision Support System, public CMS and Student Management for **20,000+ students & staff** — **15% faster** load times
+
+**Software Developer** · Cyprus International University · *2018 – 2019*
+- Student portal (Laravel, React, LDAP) and the university Android app
+
+**Freelance Web Developer** · Upwork & independent clients · *2016 – now*
+- 20+ projects: AI chatbot back ends, mobile app APIs, CRMs, Stripe / PayPal integrations — **90% delivered ahead of schedule**
+
+### 🎓 Education & certificates
+
+- **Ph.D. in Computer Engineering** (in progress) — Cyprus International University · research on blockchain systems
+- **MSc in Information Systems Engineering** — thesis *"SQL Injection Detection Using Machine Learning"* (90% accuracy)
+- **BSc in Information Systems Engineering** — Cyprus International University
+- Certificates: Advanced Laravel (2023) · Docker & Container Technologies Fundamentals (2024) · Treating Go as an Object-Oriented Language (2025)
+
+Full CV: [olgunozoktas.com/about](https://olgunozoktas.com/about) · [PDF](https://olgunozoktas.com/files/Olgun-Ozoktas-Resume.pdf)
 
 ## 🛠️ Tech stack
 
@@ -293,7 +246,7 @@ email      olgun_ozoktas@hotmail.com
 | **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Alpine.js](https://img.shields.io/badge/Alpine.js-2D3441?style=flat-square&logo=alpinedotjs&logoColor=8BC0D0) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
 | **Data** | ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
 | **Infra** | ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white) |
-| **AI & agents** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Grok](https://img.shields.io/badge/Grok-000000?style=flat-square&logo=x&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
+| **AI & agents** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white) ![Grok](https://img.shields.io/badge/Grok-000000?style=flat-square&logo=x&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
 
 ---
 
