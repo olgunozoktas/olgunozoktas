@@ -226,8 +226,8 @@ function picture(name, alt) {
 // ---------- Hero banner and product cards ----------
 // Edit these to change what the hero and product cards say.
 const PRODUCTS = [
-  { slug: "mainapp", name: "Main App", domain: "main.app", emoji: "🧭", color: "#f97316", metric: "3,447 apps", tag: "BUILDING NOW",
-    lines: ["Find the right app for your problem.", "Compare apps across 21 categories, install in one click."] },
+  { slug: "mainapp", name: "Main App", domain: "main.app", emoji: "🧭", color: "#f97316", metric: "3,447 apps", tag: "BUILDING NOW", wide: true,
+    lines: ["Find the right app for your problem — apps, browser extensions and website templates in one place.", "Compare 3,447 apps across 21 categories and install in one click. HTMLPick templates now live here too."] },
   { slug: "findutils", name: "FindUtils", domain: "findutils.com", emoji: "⚡", color: "#2f81f7", metric: "463 tools",
     lines: ["Browser tools, one job each.", "REST API and MCP server included."] },
   { slug: "emojifavicons", name: "EmojiFavicons", domain: "emojifavicons.com", emoji: "🎯", color: "#e3a008", metric: "3,773 emojis",
@@ -236,8 +236,6 @@ const PRODUCTS = [
     lines: ["Analytics for websites, apps and servers.", "Cohorts, funnels and AI explanations."] },
   { slug: "portfolio", name: "Olgun Özoktaş", domain: "olgunozoktas.com", emoji: "🌐", color: "#3fb950", metric: "AI assistant",
     lines: ["Portfolio, projects and experience.", "Ask the assistant anything about my work."] },
-  { slug: "htmlpick", name: "HTMLPick", domain: "htmlpick.com", emoji: "🎨", color: "#db61a2", metric: "Templates",
-    lines: ["Website themes and templates", "from independent creators."] },
 ];
 
 const MONO = `font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"`;
@@ -302,7 +300,7 @@ ${lineEls.join("\n")}
 }
 
 function cardSvg(p, t, dark) {
-  const w = 430, h = 130;
+  const w = p.wide ? 880 : 430, h = 130;
   const tagW = p.tag ? p.tag.length * 6.6 + 16 : 0;
   const mW = p.metric.length * 7 + 20;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" ${FONT}>
@@ -317,7 +315,7 @@ function cardSvg(p, t, dark) {
 ${p.tag ? `<rect x="${w - 18 - tagW}" y="20" width="${tagW}" height="20" rx="10" fill="${p.color}"/><text x="${w - 18 - tagW / 2}" y="34" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.5">${esc(p.tag)}</text>` :
   `<rect x="${w - 18 - mW}" y="20" width="${mW}" height="20" rx="10" fill="none" stroke="${p.color}"/><text x="${w - 18 - mW / 2}" y="34" fill="${p.color}" font-size="11" font-weight="600" text-anchor="middle">${esc(p.metric)}</text>`}
 <text x="24" y="94" fill="${t.text}" font-size="13">${esc(p.lines[0])}</text>
-<text x="24" y="113" fill="${t.muted}" font-size="12.5">${esc(p.lines[1])}${p.tag ? ` · ${esc(p.metric)}` : ""}</text>
+<text x="24" y="113" fill="${t.muted}" font-size="12.5">${esc(p.lines[1])}</text>
 </svg>`;
 }
 
@@ -334,7 +332,9 @@ async function main() {
     await writeFile(`${OUT}/hero-${name}.svg`, heroSvg(data, t, name === "dark"));
     for (const p of PRODUCTS) await writeFile(`${OUT}/card-${p.slug}-${name}.svg`, cardSvg(p, t, name === "dark"));
   }
-  const block = ys.map((y) => picture(`heatmap-${y}`, `${y} contribution heatmap`)).join("\n\n");
+  const pics = ys.map((y) => picture(`heatmap-${y}`, `${y} contribution heatmap`));
+  pics.splice(1, 0, picture("snake", "Contribution snake eating this year's graph"));
+  const block = pics.join("\n\n");
   const readme = await readFile("README.md", "utf8");
   const next = readme.replace(
     /<!-- HEATMAPS:START -->[\s\S]*?<!-- HEATMAPS:END -->/,
