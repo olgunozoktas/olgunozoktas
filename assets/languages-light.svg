@@ -2,24 +2,24 @@
 <rect x="0.5" y="0.5" width="839" height="153" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <text x="20" y="28" fill="#1f2328" font-size="14" font-weight="600">Languages across my public repositories</text>
 <clipPath id="c"><rect x="20" y="44" width="800" height="10" rx="5"/></clipPath>
-<g clip-path="url(#c)"><rect x="20" y="44" width="455.72131877181243" height="10" fill="#f1e05a"/><rect x="475.72131877181243" y="44" width="271.5595199335503" height="10" fill="#4F5D95"/><rect x="747.2808387053627" y="44" width="16.83876238673035" height="10" fill="#dea584"/><rect x="764.119601092093" y="44" width="14.408953771371152" height="10" fill="#f7523f"/><rect x="778.5285548634641" y="44" width="8.930039331871814" height="10" fill="#663399"/><rect x="787.458594195336" y="44" width="6.95407452069981" height="10" fill="#00ADD8"/><rect x="794.4126687160358" y="44" width="6.066177588191675" height="10" fill="#e34c26"/><rect x="800.4788463042274" y="44" width="5.735857790576493" height="10" fill="#89e051"/><rect x="806.2147040948039" y="44" width="13.785295905195955" height="10" fill="#59636e"/></g>
+<g clip-path="url(#c)"><rect x="20" y="44" width="399.66971818099535" height="10" fill="#f1e05a"/><rect x="419.66971818099535" y="44" width="234.72312829975203" height="10" fill="#4F5D95"/><rect x="654.3928464807474" y="44" width="74.2162836526311" height="10" fill="#555555"/><rect x="728.6091301333785" y="44" width="21.73610598897756" height="10" fill="#dea584"/><rect x="750.345236122356" y="44" width="13.64339802591572" height="10" fill="#3572A5"/><rect x="763.9886341482718" y="44" width="11.748337287786624" height="10" fill="#f7523f"/><rect x="775.7369714360584" y="44" width="8.685239221418986" height="10" fill="#89e051"/><rect x="784.4222106574774" y="44" width="7.281105604799736" height="10" fill="#663399"/><rect x="791.7033162622772" y="44" width="28.296683737722866" height="10" fill="#59636e"/></g>
 <circle cx="25" cy="78" r="5" fill="#f1e05a"/>
 <text x="36" y="82" fill="#1f2328" font-size="12">JavaScript</text>
-<text x="266.6666666666667" y="82" fill="#59636e" font-size="12" text-anchor="end">57.0%</text><circle cx="291.6666666666667" cy="78" r="5" fill="#4F5D95"/>
+<text x="266.6666666666667" y="82" fill="#59636e" font-size="12" text-anchor="end">50.0%</text><circle cx="291.6666666666667" cy="78" r="5" fill="#4F5D95"/>
 <text x="302.6666666666667" y="82" fill="#1f2328" font-size="12">PHP</text>
-<text x="533.3333333333334" y="82" fill="#59636e" font-size="12" text-anchor="end">33.9%</text><circle cx="558.3333333333334" cy="78" r="5" fill="#dea584"/>
-<text x="569.3333333333334" y="82" fill="#1f2328" font-size="12">Rust</text>
-<text x="800" y="82" fill="#59636e" font-size="12" text-anchor="end">2.1%</text><circle cx="25" cy="100" r="5" fill="#f7523f"/>
-<text x="36" y="104" fill="#1f2328" font-size="12">Blade</text>
-<text x="266.6666666666667" y="104" fill="#59636e" font-size="12" text-anchor="end">1.8%</text><circle cx="291.6666666666667" cy="100" r="5" fill="#663399"/>
-<text x="302.6666666666667" y="104" fill="#1f2328" font-size="12">CSS</text>
-<text x="533.3333333333334" y="104" fill="#59636e" font-size="12" text-anchor="end">1.1%</text><circle cx="558.3333333333334" cy="100" r="5" fill="#00ADD8"/>
-<text x="569.3333333333334" y="104" fill="#1f2328" font-size="12">Go</text>
-<text x="800" y="104" fill="#59636e" font-size="12" text-anchor="end">0.9%</text><circle cx="25" cy="122" r="5" fill="#e34c26"/>
-<text x="36" y="126" fill="#1f2328" font-size="12">HTML</text>
-<text x="266.6666666666667" y="126" fill="#59636e" font-size="12" text-anchor="end">0.8%</text><circle cx="291.6666666666667" cy="122" r="5" fill="#89e051"/>
-<text x="302.6666666666667" y="126" fill="#1f2328" font-size="12">Shell</text>
-<text x="533.3333333333334" y="126" fill="#59636e" font-size="12" text-anchor="end">0.7%</text><circle cx="558.3333333333334" cy="122" r="5" fill="#59636e"/>
+<text x="533.3333333333334" y="82" fill="#59636e" font-size="12" text-anchor="end">29.3%</text><circle cx="558.3333333333334" cy="78" r="5" fill="#555555"/>
+<text x="569.3333333333334" y="82" fill="#1f2328" font-size="12">C</text>
+<text x="800" y="82" fill="#59636e" font-size="12" text-anchor="end">9.3%</text><circle cx="25" cy="100" r="5" fill="#dea584"/>
+<text x="36" y="104" fill="#1f2328" font-size="12">Rust</text>
+<text x="266.6666666666667" y="104" fill="#59636e" font-size="12" text-anchor="end">2.7%</text><circle cx="291.6666666666667" cy="100" r="5" fill="#3572A5"/>
+<text x="302.6666666666667" y="104" fill="#1f2328" font-size="12">Python</text>
+<text x="533.3333333333334" y="104" fill="#59636e" font-size="12" text-anchor="end">1.7%</text><circle cx="558.3333333333334" cy="100" r="5" fill="#f7523f"/>
+<text x="569.3333333333334" y="104" fill="#1f2328" font-size="12">Blade</text>
+<text x="800" y="104" fill="#59636e" font-size="12" text-anchor="end">1.5%</text><circle cx="25" cy="122" r="5" fill="#89e051"/>
+<text x="36" y="126" fill="#1f2328" font-size="12">Shell</text>
+<text x="266.6666666666667" y="126" fill="#59636e" font-size="12" text-anchor="end">1.1%</text><circle cx="291.6666666666667" cy="122" r="5" fill="#663399"/>
+<text x="302.6666666666667" y="126" fill="#1f2328" font-size="12">CSS</text>
+<text x="533.3333333333334" y="126" fill="#59636e" font-size="12" text-anchor="end">0.9%</text><circle cx="558.3333333333334" cy="122" r="5" fill="#59636e"/>
 <text x="569.3333333333334" y="126" fill="#1f2328" font-size="12">Other</text>
-<text x="800" y="126" fill="#59636e" font-size="12" text-anchor="end">1.7%</text>
+<text x="800" y="126" fill="#59636e" font-size="12" text-anchor="end">3.5%</text>
 </svg>
