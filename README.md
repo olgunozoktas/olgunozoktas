@@ -146,18 +146,23 @@ I build the systems a business depends on — the ones that have to stay fast, s
 
 <!-- HEATMAPS:START -->
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2027-dark.svg" />
+  <img src="./assets/heatmap-2027-light.svg" alt="2027 contribution heatmap" width="100%" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2026-dark.svg" />
   <img src="./assets/heatmap-2026-light.svg" alt="2026 contribution heatmap" width="100%" />
 </picture>
+
+<details>
+<summary><b>Show earlier years (2016–2025)</b></summary>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2025-dark.svg" />
   <img src="./assets/heatmap-2025-light.svg" alt="2025 contribution heatmap" width="100%" />
 </picture>
-
-<details>
-<summary><b>Show earlier years (2016–2024)</b></summary>
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-2024-dark.svg" />
